@@ -2,9 +2,8 @@ I'm Zach Stern, a commercial lawyer. I turn contract terms into decisions a busi
 
 AI tools write the code. I decide what each project is for and check what comes back.
 
-Three projects to start with:
+Two projects to start with:
 
-- [Interleaf](https://sternone.net/case-studies/interleaf/), a contract workstation that keeps the question next to the words
 - [SaveBench](https://sternone.net/case-studies/savebench/), where AI models design factories in the game Satisfactory, and the game measures what they produce
 - [Epistemic Skills](https://sternone.net/case-studies/epistemic-skills/), written methods for AI agents (AI tools that carry out a multi-step task on their own), with [public source](https://github.com/ZMS-Labs/epistemic-skills)
 
