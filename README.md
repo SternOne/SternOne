@@ -1,4 +1,4 @@
-I'm Zach Stern, a commercial lawyer. I turn contract terms into decisions a business can act on, and I build the processes that make the next agreement easier. ZMS Labs is the name I use for my independent projects, around contracts, writing, games and the practical problems I run into with AI tools.
+I’m Zach Stern, a Principal Legal Solutions Architect at iManage. I spent 18 years practicing law before joining iManage. ZMS Labs is where I work on independent software projects.
 
 AI tools write the code. I decide what each project is for and check what comes back.
 
