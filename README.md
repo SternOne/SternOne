@@ -13,4 +13,4 @@ These are personal projects. Each case study says what's been tested so far.
 
 [sternone.net](https://sternone.net/) · [How I work with AI tools](https://sternone.net/about.html#how-i-work) · [ZMS Labs on GitHub](https://github.com/ZMS-Labs)
 
-Questions and conversations are welcome through [LinkedIn](https://www.linkedin.com/in/zachary-s-21125214/).
+Questions and conversations are welcome through [LinkedIn](https://www.linkedin.com/in/sternone/).
